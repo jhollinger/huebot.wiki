@@ -61,3 +61,19 @@ The ID or name of the group/room that this transition applies to.
 **groups**
 
 An array of group/room IDs or names that this transition applies to. The transition will be applied to all groups at the same time.
+
+**time**
+
+Length of time the transition should take (defaults to 4). The unit is tenths of a second. So 1 = 0.1s, 5 = 0.5s, 10 = 1.0s, 11 = 1.1s, etc.
+
+**wait**
+
+Wait for this length of time before starting the next transition. The unit is tenths of a second. So 1 = 0.1s, 5 = 0.5s, 10 = 1.0s, 11 = 1.1s, etc.
+
+**parallel**
+
+Defines an array of nested transitions that will be execute in parallel. This is how you would get multiple lights to different things in the same step. See [Parallel Transitions](parallel-transitions) for examples and more details.
+
+### Color options
+
+TODO
