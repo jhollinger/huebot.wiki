@@ -44,5 +44,20 @@ When specified, this transition will run after `transitions` complete. Note that
 
 ## Transitions
 
-A transition defines a state that your lights should be in.
+A transition defines a state that your lights should be in. Note that *at least* one of `device`, `devices`, `light`, `lights`, `group` or `groups` must be given.
 
+**light**
+
+The ID or name of the light that this transition applies to.
+
+**lights**
+
+An array of light IDs or names that this transition applies to. The transition will be applied to all lights at the same time.
+
+**group**
+
+The ID or name of the group/room that this transition applies to.
+
+**groups**
+
+An array of group/room IDs or names that this transition applies to. The transition will be applied to all groups at the same time.
