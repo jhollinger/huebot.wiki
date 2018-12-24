@@ -16,6 +16,14 @@ The ID or name of the group/room that this transition applies to.
 
 An array of group/room IDs or names that this transition applies to. The transition will be applied to all groups at the same time.
 
+**device**
+
+The variable name of a light or group that was given on the command line. They are named `$1`, `$2`, `$3`, etc. The special variable `$all` can be used to reference all lights/groups that were given.
+
+**devices**
+
+An array of variable names for lights/groups that were given on the command line. They are named `$1`, `$2`, `$3`, etc.
+
 **time**
 
 Length of time the transition should take (defaults to 4). The unit is tenths of a second. So 1 = 0.1s, 5 = 0.5s, 10 = 1.0s, 11 = 1.1s, etc.
