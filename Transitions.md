@@ -1,4 +1,8 @@
-A transition defines a state that your lights should be in. Note that *at least* one of `device`, `devices`, `light`, `lights`, `group` or `groups` must be given.
+A transition defines a state that your lights should be in. Your program will define one or more transitions for your lights to cycle through.
+
+## Device Options
+
+These options define which lights/groups the transition affects. At least one option must be given.
 
 **light**
 
@@ -24,18 +28,20 @@ The variable name of a light or group that was given on the command line. They a
 
 An array of variable names for lights/groups that were given on the command line. They are named `$1`, `$2`, `$3`, etc.
 
+## Duration options
+
 **time**
 
-Length of time the transition should take (defaults to 4). The unit is tenths of a second. So 1 = 0.1s, 5 = 0.5s, 10 = 1.0s, 11 = 1.1s, etc.
+Length of time the lights should take to transition (defaults to 4). The unit is tenths of a second. So 1 = 0.1s, 5 = 0.5s, 10 = 1.0s, 11 = 1.1s, etc.
 
 **wait**
 
-Wait for this length of time before starting the next transition. The unit is tenths of a second. So 1 = 0.1s, 5 = 0.5s, 10 = 1.0s, 11 = 1.1s, etc.
+Wait for this length of time before beginning the next transition. The unit is tenths of a second. So 1 = 0.1s, 5 = 0.5s, 10 = 1.0s, 11 = 1.1s, etc.
 
 **parallel**
 
 Defines an array of nested transitions that will be execute in parallel. This is how you would get multiple lights to different things in the same step. See [Parallel Transitions](parallel-transitions) for examples and more details.
 
-### Color options
+## Color options
 
 TODO
