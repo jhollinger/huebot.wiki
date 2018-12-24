@@ -44,7 +44,17 @@ Defines an array of nested transitions that will be execute in parallel. This is
 
 ## Color options
 
-TODO
+The light color can be defined three ways: hue/saturation/brightness, X/Y coordinates, or color temperature.
+
+**hue/sat/bri**
+
+* hue is 0-65535, with 0 and 65535 being reds, and ~30000 being greens.
+* sat is 0-254, with 254 being full saturation.
+* bri is 0-254, with 254 being full brightness.
+
+**xy TODO**
+
+**color temp TODO**
 
 ## Example using all options
 
