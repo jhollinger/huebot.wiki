@@ -45,3 +45,35 @@ Defines an array of nested transitions that will be execute in parallel. This is
 ## Color options
 
 TODO
+
+## Example using all options
+
+Some of these options conflict, but it shows how each is used. `parallel` is excluded. See [Parallel Transitions](parallel-transitions) for examples of that.
+
+```yaml
+transitions:
+  # the first transition
+  - light: Bookshelf Left
+    lights:
+      - Bookshelf Left
+      - Bookshelf Right
+
+    group: Living Room
+    groups:
+      - Living Room
+      - Master Bedroom
+
+    device: $all
+    devices:
+      - $1
+      - $2
+
+    time: 30
+    wait: 50
+
+    # TODO color options
+
+  # the second transition
+  - light: Bookshelf Right
+    ...
+```
