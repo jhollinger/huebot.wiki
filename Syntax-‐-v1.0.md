@@ -56,7 +56,7 @@ devices:
   INPUTS?
 ```
 
-## GROUPS
+### GROUPS
 
 Groups of Hue lights.
 
@@ -66,7 +66,7 @@ groups:
   - Upstairs
 ```
 
-## LIGHTS
+### LIGHTS
 
 Individual Hue lights.
 
@@ -76,7 +76,7 @@ lights:
   - Lamp 2
 ```
 
-## INPUTS
+### INPUTS
 
 Numbered references to Hue lights and groups passed from the command line. The special input `$all` refers to every light or group passed in.
 
