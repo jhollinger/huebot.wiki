@@ -8,18 +8,21 @@ STEP = TRANSITION | SERIAL | PARALLEL
 TRANSITION
 transition:
   DEVICES?
+  PAUSE?
   STATE
 
 SERIAL
 serial:
   LOOP?
   DEVICES?
+  PAUSE?
   steps: STEP[]
 
 PARALLEL
 parallel:
   LOOP?
   DEVICES?
+  PAUSE?
   steps: STEP[]
 
 DEVICES
@@ -42,6 +45,9 @@ INPUTS
 inputs: $all | inputs:
                  - $1
                  - $2
+
+PAUSE
+pause: 5 # seconds
 
 LOOP = INFINITE_LOOP | COUNTED_LOOP | TIMER_LOOP | DEADLINE_LOOP
 
