@@ -102,7 +102,7 @@ Several types of loops may be used inside a SERIAL or PARALLEL step.
 LOOP = INFINITE_LOOP | COUNTED_LOOP | TIMER_LOOP | DEADLINE_LOOP
 ```
 
-## INFINITE_LOOP
+### INFINITE_LOOP
 
 Runs until you kill the program.
 
@@ -110,7 +110,7 @@ Runs until you kill the program.
 loop: true
 ```
 
-## COUNTED_LOOP
+### COUNTED_LOOP
 
 Performs the step N times.
 
@@ -118,7 +118,7 @@ Performs the step N times.
 loop: 10
 ```
 
-## TIMER_LOOP
+### TIMER_LOOP
 
 Performs the loop until time has run out.
 
@@ -129,7 +129,7 @@ loop:
     minutes: 15 # optional, defaults to 0
 ```
 
-## DEADLINE_LOOP
+### DEADLINE_LOOP
 
 Performs the loop until the given time.
 
