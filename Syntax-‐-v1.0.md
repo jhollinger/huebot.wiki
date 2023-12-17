@@ -1,69 +1,139 @@
-Each program is one `STEP` (with potentially infinite nested `STEP`s) as defined below.
+Each program is one `STEP` (with potentially infinite nested `STEP`s) as defined below:
 
 ```
-STEP
-
 STEP = TRANSITION | SERIAL | PARALLEL
+```
 
-TRANSITION
+## TRANSITION
+
+Performs a change on a set of devices (color, brightness, etc).
+
+Devices may be omitted if they're defined in a parent SERIAL or PARALLEL step.
+
+```
 transition:
   DEVICES?
   PAUSE?
   STATE
+```
 
-SERIAL
+## SERIAL
+
+Runs child steps in order. Child steps may be transitions, SERIAL, or PARALLEL steps.
+
+Devices are optional. If given, they'll be used in any child transitions that don't define their own devices.
+
+```
 serial:
   LOOP?
   DEVICES?
   PAUSE?
   steps: STEP[]
+```
 
-PARALLEL
+## PARALLEL
+
+Runs child steps in parallel. Child steps may be transitions, SERIAL, or PARALLEL steps.
+
+Devices are optional. If given, they'll be used in any child transitions that don't define their own devices.
+
+```
 parallel:
   LOOP?
   DEVICES?
   PAUSE?
   steps: STEP[]
+```
 
-DEVICES
+## DEVICES
+
+Defines one or more groups, lights, or CLI inputs that will be used in a transition.
+
+```
 devices:
   GROUPS?
   LIGHTS?
   INPUTS?
+```
 
-GROUPS
+## GROUPS
+
+Groups of Hue lights.
+
+```
 groups:
   - Downstairs
   - Upstairs
+```
 
-LIGHTS
+## LIGHTS
+
+Individual Hue lights.
+
+```
 lights:
   - Lamp 1
   - Lamp 2
+```
 
-INPUTS
+## INPUTS
+
+Numbered references to Hue lights and groups passed from the command line. The special input `$all` refers to every light or group passed in.
+
+```
 inputs: $all | inputs:
                  - $1
                  - $2
+```
 
-PAUSE
+## PAUSE
+
+Pauses the program for N seconds *after* the current step is finished.
+
+```
 pause: 5 # seconds
+```
 
+## LOOP
+
+Several types of loops may be used inside a SERIAL or PARALLEL step.
+
+```
 LOOP = INFINITE_LOOP | COUNTED_LOOP | TIMER_LOOP | DEADLINE_LOOP
+```
 
-INFINITE_LOOP
+## INFINITE_LOOP
+
+Runs until you kill the program.
+
+```
 loop: true
+```
 
-COUNTED_LOOP
+## COUNTED_LOOP
+
+Performs the step N times.
+
+```
 loop: 10
+```
 
-TIMER_LOOP
+## TIMER_LOOP
+
+Performs the loop until time has run out.
+
+```
 loop:
   timer:
     hours: 1    # optional, defaults to 0
     minutes: 15 # optional, defaults to 0
+```
 
-DEADLINE_LOOP
+## DEADLINE_LOOP
+
+Performs the loop until the given time.
+
+```
 loop:
   until:
     date: "YYYY-MM-DD" # optional, defaults to current date
