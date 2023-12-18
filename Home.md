@@ -1,20 +1,14 @@
-Welcome to the huebot wiki!
-
-## The huebot command
-
 You can run one or more programs using the huebot command:
 
 ```
 huebot prog1.yaml prog2.yaml
 ```
 
-If your program uses device inputs (_$all_, _$1_, _$2_, etc), you can pass them in as args:
+If your program uses [device inputs](../Devices#Inputs) (_$all_, _$1_, _$2_, etc), you can pass them in as args:
 
 ```
 huebot prog1.yaml --light "LR Lamp" --group "LR Ceiling"
 ```
-
-In your program, _$1_ would be _LR Lamp_, _$2_ would be _LR Ceiling_, and _$all_ would be all of them.
 
 ## Huebot programs
 
