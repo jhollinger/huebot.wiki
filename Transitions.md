@@ -98,3 +98,7 @@ For convenience, Huebot provides the `ctk` field, using the more familiar Kelvin
 ctk: 2000 # warmest
 ctk: 6530 # coolest
 ```
+
+## Pause
+
+Transitions may define a _pause_, telling Huebot to wait N seconds before moving to the next step. (NOTE the pause occurs _after_ the transition has finished).
