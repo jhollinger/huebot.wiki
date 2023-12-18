@@ -27,7 +27,7 @@ serial:
 
 ## devices
 
-A transition must specify which devices (lights, groups) it runs on. See [Devices](../Devices) for more details.
+A transition must specify which devices (lights, groups) it runs on. See [Devices](./Devices) for more details.
 
 In the example above, you'll notice that neither _transition_ block defines _devices_. Since both transitions were operating on the same devices, we moved _devices_ up into the _serial_ block. If a step doesn't define _devices_, it will inherit it from a parent [serial or parallel](./Serial_and_Parallel) block.
 
