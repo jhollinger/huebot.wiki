@@ -84,5 +84,5 @@ For convenience, Huebot provides the `ctk` field, using the more familiar Kelvin
 
 ```yaml
 ctk: 2000 # warmest
-ctk: 6500 # coolest
+ctk: 6530 # coolest
 ```
