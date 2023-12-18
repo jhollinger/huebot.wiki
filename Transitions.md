@@ -1,23 +1,35 @@
 A transition defines a state that your lights should be in. Your program will define one or more transitions for your lights to cycle through.
 
-Here is the simplest possible Huebot program: a single transition.
+Here's a simple program with two transitions:
 
 ```yaml
-transition:
+serial:
   # apply to all devices passed in as args
   devices:
     inputs: $all
-  # turn the light on and bright red
-  state:
-    on: true
-    bri: 254
-    hue: 160
-    sat: 254
+  steps:
+    - transition:
+        # turn the light on and bright red
+        state:
+          on: true
+          bri: 254
+          hue: 160
+          sat: 254
+        # pause for 1 min
+        pause: 60
+
+    - transition:
+        # slowly dim the lights over 30 seconds
+        state:
+          bri: 100
+          time: 30
 ```
 
 ## devices
 
-A transition must specify which devices (lights, groups) it runs on. If omitted, a transition will inherit any devices defined by a parent [Serial or Parallel](../Serial_and_Parallel). See [Devices](../Devices) for more details.
+A transition must specify which devices (lights, groups) it runs on. See [Devices](../Devices) for more details.
+
+In the example above, you'll notice that neither _transition_ block defines _devices_. Since both transitions were operating on the same devices, we moved _devices_ up into the _serial_ block. If a step doesn't define _devices_, it will inherit it from a parent [serial or parallel](./Serial_and_Parallel) block.
 
 ## state
 
