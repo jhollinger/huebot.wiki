@@ -10,8 +10,6 @@ If your program uses [device inputs](./Devices#Inputs) (_$all_, _$1_, _$2_, etc)
 huebot prog1.yaml --light "LR Lamp" --group "LR Ceiling"
 ```
 
-## Huebot programs
-
 The simplest Huebot program is a single [transition](./Transitions). The one below uses input devices, but it could also specify light or group names. Read more about [devices](./Devices).
 
 ```yaml
