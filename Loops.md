@@ -2,7 +2,8 @@ A _loop_ tells a [serial or parallel block](./Serial-and-Parallel) to repeat its
 
 ```yaml
 serial:
-  loop: 10
+  loop:
+    count: 10
   devices:
     inputs $all
   steps:
@@ -23,7 +24,8 @@ Infinite loops will repeat forever until the program is killed.
 
 ```yaml
 serial:
-  loop: true
+  loop:
+    infinite: true
   steps:
     ...
 ```
@@ -34,7 +36,8 @@ Counted loops will run N times.
 
 ```yaml
 serial:
-  loop: 52
+  loop:
+    count: 52
   steps:
     ...
 ```
@@ -65,6 +68,19 @@ serial:
     until:
       date: "2023-12-05" # Dec 5, 2023
       time: "14:30"      # 2:30pm
+  steps:
+    ...
+```
+
+## Pauses
+
+Any time of loop may have a _pause_, which tells Huebot to wait N seconds at the end of every loop iteration before continuing.
+
+```yaml
+serial:
+  loop:
+    count: 10
+    pause: 30
   steps:
     ...
 ```
