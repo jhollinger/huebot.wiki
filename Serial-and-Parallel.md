@@ -2,6 +2,8 @@ _serial_ and _parallel_ blocks are the heart of Huebot programs. A _serial_ bloc
 
 Either may specify one of [several types of loops](./Loops), causing the steps to be repeated for some amount of time.
 
+A _pause_ may be defined, telling Huebot to wait N seconds after all steps (and loops) are finished before moving on.
+
 The steps in a _serial_ or _parallel_ block don't have to be [transitions](./Transitions) - they can also be nested _serial_ or _parallel_ blocks. These simple rules allow for arbitrarily complex Huebot programs.
 
 ## Nested loop example
@@ -26,7 +28,7 @@ serial:
         loop:
           timer:
             hours: 1
-        pause: 300
+        pause: 90
         steps:
           # Parallel step 1 (runs three serial steps)
           - serial:
