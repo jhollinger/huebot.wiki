@@ -17,6 +17,16 @@ transition:
   STATE
 ```
 
+## STATE
+
+This is where you set your lights' colors, brightness, and turn them on/off. See [Transitions](../Transitions) for full documentation.
+
+```
+state:
+  on: true
+  bri: 254
+```
+
 ## SERIAL
 
 Runs child steps in order. Child steps may be transitions, SERIAL, or PARALLEL steps.
