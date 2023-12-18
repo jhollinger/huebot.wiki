@@ -19,7 +19,7 @@ transition:
 
 ## STATE
 
-This is where you set your lights' colors, brightness, and turn them on/off. See [Transitions](../Transitions) for full documentation.
+This is where you set your lights' colors, brightness, and turn them on/off. See [Transitions](./Transitions) for full documentation.
 
 ```
 state:
