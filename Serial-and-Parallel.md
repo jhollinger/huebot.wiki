@@ -26,6 +26,7 @@ serial:
         loop:
           timer:
             hours: 1
+        pause: 300
         steps:
           # Parallel step 1 (runs three serial steps)
           - serial:
