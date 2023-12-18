@@ -12,7 +12,8 @@ This example has an outer _serial_ block in an infinite loop. It will run its st
 
 ```yaml
 serial:
-  loop: true
+  loop:
+    infinite: true
   steps:
     # The first step is some transition
     - transition:
