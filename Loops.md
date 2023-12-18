@@ -5,7 +5,7 @@ serial:
   loop:
     count: 10
   devices:
-    inputs $all
+    inputs: $all
   steps:
     - transition:
         state:
