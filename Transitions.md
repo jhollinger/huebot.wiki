@@ -30,19 +30,12 @@ on: true
 on: false
 ```
 
-### Color
+### Brightness
 
-Color can be defined three ways: hue/saturation/brightness, X/Y coordinates, or color temperature.
-
-**hue/sat/bri**
-
-* hue is 0-65535, with 0 and 65535 being reds, and ~30000 being greens.
-* sat is 0-254, with 254 being full saturation.
-* bri is 0-254, with 254 being full brightness.
-
-**xy TODO**
-
-**color temp TODO**
+```yaml
+bri: 0   # nearly off
+bri: 254 # full brightness
+```
 
 ### Time
 
@@ -53,3 +46,43 @@ time: 3.5
 ```
 
 If `time` is omitted, Hue devices default to 0.4 seconds.
+
+### Color
+
+Color can be defined three ways: hue/saturation, X/Y coordinates, or color temperature.
+
+#### Hue/Sat
+
+* hue is 0-65535, with 0 and 65535 being reds, and ~30000 being greens.
+* sat is 0-254, with 254 being full saturation.
+
+```yaml
+hue: 65535
+sat: 254
+```
+
+#### X/Y Coordinates
+
+You can map RGB values to color coordinates using [tools like this](https://viereck.ch/hue-xy-rgb/).
+
+```yaml
+xy:
+  - 0.163 # x
+  - 0.074 # y
+```
+
+#### Color Temperature
+
+For white Hue lights, you can set the color temperature using the [Mired](https://en.wikipedia.org/wiki/Mired) `ct` field.
+
+```yaml
+ct: 500 # warmest
+ct: 153 # coolest
+```
+
+For convenience, Huebot provides the `ctk` field, using the more familiar Kelvin color temperature scale.
+
+```yaml
+ctk: 2000 # warmest
+ctk: 6500 # coolest
+```
