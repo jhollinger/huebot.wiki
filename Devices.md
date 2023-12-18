@@ -1,4 +1,4 @@
-[Transitions](../Transitions) require on or more Hue lights or groups to operate on. A _devices_ block must contain one or more of: `lights`, `groups`, and `inputs`.
+[Transitions](../Transitions) require on or more Hue lights or groups to operate on. A _devices_ block contain one or more of: `lights`, `groups`, and `inputs`.
 
 ## Lights
 
