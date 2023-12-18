@@ -1,8 +1,8 @@
 _serial_ and _parallel_ blocks are the heart of Huebot programs. A _serial_ block defines a set of steps that run one after the other. A _parallel_ block defines a set of steps that run at the same time.
 
-Either may specify one of [several types of loops](../Loops), causing the steps to be repeated for some amount of time.
+Either may specify one of [several types of loops](./Loops), causing the steps to be repeated for some amount of time.
 
-The steps in a _serial_ or _parallel_ block don't have to be [transitions](../Transitions) - they can also be nested _serial_ or _parallel_ blocks. These simple rules allow for arbitrarily complex Huebot programs.
+The steps in a _serial_ or _parallel_ block don't have to be [transitions](./Transitions) - they can also be nested _serial_ or _parallel_ blocks. These simple rules allow for arbitrarily complex Huebot programs.
 
 ## Nested loop example
 
