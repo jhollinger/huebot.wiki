@@ -117,7 +117,9 @@ LOOP = INFINITE_LOOP | COUNTED_LOOP | TIMER_LOOP | DEADLINE_LOOP
 Runs until you kill the program.
 
 ```
-loop: true
+loop:
+  infinite: true
+  PAUSE?
 ```
 
 ### COUNTED_LOOP
@@ -125,7 +127,9 @@ loop: true
 Performs the step N times.
 
 ```
-loop: 10
+loop:
+  count: 10
+  PAUSE?
 ```
 
 ### TIMER_LOOP
@@ -137,6 +141,7 @@ loop:
   timer:
     hours: 1    # optional, defaults to 0
     minutes: 15 # optional, defaults to 0
+  PAUSE?
 ```
 
 ### DEADLINE_LOOP
@@ -148,4 +153,5 @@ loop:
   until:
     date: "YYYY-MM-DD" # optional, defaults to current date
     time: "HH:MM"      # optional, defaults to "00:00"
+  PAUSE?
 ```
