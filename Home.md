@@ -33,7 +33,7 @@ transition:
 
 Interesting programs will have multiple transitions. Huebot can run programs with serial steps, parallel steps, or complex nested structures of both.
 
-The following program shows of nested [serial & parallel](./Serial-and-Parallel) steps as well as [loops](./Loops).
+The following program shows off nested [serial & parallel](./Serial-and-Parallel) steps as well as [loops](./Loops).
 
 ```yaml
 serial:
