@@ -1,13 +1,21 @@
 You can run one or more programs using the huebot command:
 
-```
+```bash
 huebot prog1.yaml prog2.yaml
 ```
 
 If your program uses [device inputs](./Devices#Inputs) (_$all_, _$1_, _$2_, etc), you can pass them in as args:
 
-```
+```bash
 huebot prog1.yaml --light "LR Lamp" --group "LR Ceiling"
+```
+
+You can capture programs from pipes or standard input:
+
+```bash
+cat prog.yaml | huebot run
+huebot run < prog.yaml
+huebot run -i
 ```
 
 The simplest Huebot program is a single [transition](./Transitions). The one below uses input devices, but it could also specify light or group names. Read more about [devices](./Devices).
