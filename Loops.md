@@ -74,7 +74,7 @@ serial:
 
 ## Pauses
 
-Any time of loop may have a _pause_, which tells Huebot to wait N seconds at the end of every loop iteration before continuing.
+Any type of loop may have a _pause_, which tells Huebot to wait N seconds at the end of every loop iteration before continuing.
 
 ```yaml
 serial:
