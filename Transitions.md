@@ -49,6 +49,13 @@ bri: 0   # nearly off
 bri: 254 # full brightness
 ```
 
+For convenience, Huebot also allows brightness to be given as a percent:
+
+```yaml
+bri: 0%   # nearly off
+bri: 100% # full brightness
+```
+
 ### Time
 
 You can specify how many seconds a transition should take with the `time` field, down to tens of a second.
