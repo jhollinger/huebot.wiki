@@ -18,7 +18,7 @@ huebot run < prog.yaml
 huebot run -i
 ```
 
-_NOTE All examples will be in YAML, but JSON is also supported!_
+_NOTE All examples are in YAML, but JSON is also supported!_
 
 The simplest Huebot program is a single [transition](./Transitions). The one below uses input devices, but it could also specify light or group names. Read more about [devices](./Devices).
 
