@@ -1,13 +1,13 @@
 You can run one or more programs using the huebot command:
 
 ```bash
-huebot prog1.yaml prog2.json
+huebot run prog1.yaml prog2.json
 ```
 
 If your program uses [device inputs](./Devices#Inputs) (_$all_, _$1_, _$2_, etc), you can pass them in as args:
 
 ```bash
-huebot prog1.yaml --light "LR Lamp" --group "LR Ceiling"
+huebot run prog1.yaml --light "LR Lamp" --group "LR Ceiling"
 ```
 
 You can capture programs from pipes or standard input:
@@ -16,6 +16,12 @@ You can capture programs from pipes or standard input:
 cat prog.yaml | huebot run
 huebot run < prog.yaml
 huebot run -i
+```
+
+Validate your programs before running them:
+
+```bash
+huebot check prog1.yaml --light "LR Lamp" --group "LR Ceiling"
 ```
 
 _NOTE All examples are in YAML, but JSON is also supported!_
