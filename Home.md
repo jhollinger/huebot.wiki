@@ -1,7 +1,7 @@
 You can run one or more programs using the huebot command:
 
 ```bash
-huebot prog1.yaml prog2.yaml
+huebot prog1.yaml prog2.json
 ```
 
 If your program uses [device inputs](./Devices#Inputs) (_$all_, _$1_, _$2_, etc), you can pass them in as args:
