@@ -23,114 +23,106 @@ serial:
             hours: 1
         steps:
           # fade down
-          - serial:
+          - transition:
+              devices:
+                inputs:
+                  - $1
+              state:
+                bri: 75
+                time: 1.3
+              wait: false
               pause:
-                after: 1.5
-              steps:
-                - transition:
-                    devices:
-                      inputs:
-                        - $1
-                    state:
-                      bri: 75
-                      time: 1.3
-                    wait: false
-                    pause:
-                      after: 0.4
-                - transition:
-                    devices:
-                      inputs:
-                        - $2
-                    state:
-                      bri: 75
-                      time: 1.3
-                    wait: false
-                    pause:
-                      after: 0.4
-                - transition:
-                    devices:
-                      inputs:
-                        - $3
-                    state:
-                      bri: 75
-                      time: 1.3
-                    wait: false
-                    pause:
-                      after: 0.4
-                - transition:
-                    devices:
-                      inputs:
-                        - $4
-                    state:
-                      bri: 75
-                      time: 1.3
-                    wait: false
-                    pause:
-                      after: 0.4
-                - transition:
-                    devices:
-                      inputs:
-                        - $5
-                    state:
-                      bri: 75
-                      time: 1.3
-                    wait: false
-                    pause:
-                      after: 0.4
+                after: 0.4
+          - transition:
+              devices:
+                inputs:
+                  - $2
+              state:
+                bri: 75
+                time: 1.3
+              wait: false
+              pause:
+                after: 0.4
+          - transition:
+              devices:
+                inputs:
+                  - $3
+              state:
+                bri: 75
+                time: 1.3
+              wait: false
+              pause:
+                after: 0.4
+          - transition:
+              devices:
+                inputs:
+                  - $4
+              state:
+                bri: 75
+                time: 1.3
+              wait: false
+              pause:
+                after: 0.4
+          - transition:
+              devices:
+                inputs:
+                  - $5
+              state:
+                bri: 75
+                time: 1.3
+              wait: false
+              pause:
+                after: 2
 
           # fade up
-          - serial:
+          - transition:
+              devices:
+                inputs:
+                  - $5
+              state:
+                bri: 200
+                time: 1.3
+              wait: false
               pause:
-                after: 1.5
-              steps:
-                - transition:
-                    devices:
-                      inputs:
-                        - $5
-                    state:
-                      bri: 200
-                      time: 1.3
-                    wait: false
-                    pause:
-                      after: 0.4
-                - transition:
-                    devices:
-                      inputs:
-                        - $4
-                    state:
-                      bri: 200
-                      time: 1.3
-                    wait: false
-                    pause:
-                      after: 0.4
-                - transition:
-                    devices:
-                      inputs:
-                        - $3
-                    state:
-                      bri: 200
-                      time: 1.3
-                    wait: false
-                    pause:
-                      after: 0.4
-                - transition:
-                    devices:
-                      inputs:
-                        - $2
-                    state:
-                      bri: 200
-                      time: 1.3
-                    wait: false
-                    pause:
-                      after: 0.4
-                - transition:
-                    devices:
-                      inputs:
-                        - $1
-                    state:
-                      bri: 200
-                      time: 1.3
-                    wait: false
-                    pause:
-                      after: 0.4
+                after: 0.4
+          - transition:
+              devices:
+                inputs:
+                  - $4
+              state:
+                bri: 200
+                time: 1.3
+              wait: false
+              pause:
+                after: 0.4
+          - transition:
+              devices:
+                inputs:
+                  - $3
+              state:
+                bri: 200
+                time: 1.3
+              wait: false
+              pause:
+                after: 0.4
+          - transition:
+              devices:
+                inputs:
+                  - $2
+              state:
+                bri: 200
+                time: 1.3
+              wait: false
+              pause:
+                after: 0.4
+          - transition:
+              devices:
+                inputs:
+                  - $1
+              state:
+                bri: 200
+                time: 1.3
+              wait: false
+              pause:
+                after: 2
 ```
