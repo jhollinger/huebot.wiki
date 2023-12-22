@@ -16,7 +16,8 @@ serial:
           hue: 160
           sat: 254
         # pause for 1 min
-        pause: 60
+        pause:
+          after: 60
 
     - transition:
         # slowly dim the lights over 30 seconds
