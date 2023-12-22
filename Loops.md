@@ -88,13 +88,30 @@ serial:
 
 ## Pauses
 
-Any type of loop may have a _pause_, which tells Huebot to wait N seconds at the end of every loop iteration.
+Any type of loop may have a _pause_, which tells Huebot to wait N seconds before and/or after every loop iteration.
 
 ```yaml
 serial:
-  loop:
-    count: 10
-    pause: 30
+  pause:
+    before: 2
+    after: 5.2
+  steps:
+    ...
+```
+
+Random times may also be used:
+
+```yaml
+serial:
+  pause:
+    before:
+      random:
+        min: 1.5
+        max: 5.5
+    after:
+      random:
+        min: 5
+        max: 60
   steps:
     ...
 ```
