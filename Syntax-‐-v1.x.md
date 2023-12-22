@@ -122,6 +122,19 @@ pause:
   after: 3
 ```
 
+## WAIT
+
+### Version 1.1
+
+By default, Huebot pauses the program until a transition is complete. To skip this, set `wait: false`.
+
+```
+transition:
+  state:
+    ...
+  wait: false
+```
+
 ## LOOP
 
 Several types of loops may be used inside a SERIAL or PARALLEL step.
