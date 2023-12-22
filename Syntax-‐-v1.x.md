@@ -117,9 +117,30 @@ pause: 5 # seconds after
 
 ```
 pause: 3
+
 pause:
   before: 1.5
   after: 3
+```
+
+### Version 1.2
+
+```yaml
+pause: 3
+
+pause:
+  before: 1.5
+  after: 3
+
+pause:
+  before:
+    random:
+      min: 1.2
+      max: 10
+  after:
+    random:
+      min: 5
+      max: 20.5
 ```
 
 ## WAIT
@@ -140,7 +161,7 @@ transition:
 Several types of loops may be used inside a SERIAL or PARALLEL step.
 
 ```
-LOOP = INFINITE_LOOP | COUNTED_LOOP | TIMER_LOOP | DEADLINE_LOOP
+LOOP = INFINITE_LOOP | COUNTED_LOOP | RANDOM_LOOP | TIMER_LOOP | DEADLINE_LOOP
 ```
 
 ### INFINITE_LOOP
@@ -161,6 +182,17 @@ Performs the step N times.
 loop:
   count: 10
   PAUSE?
+```
+
+### RANDOM_LOOP
+
+Performs the loop a random number of times:
+
+```
+loop:
+  random:
+    min: 1
+    max: 10
 ```
 
 ### TIMER_LOOP
