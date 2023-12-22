@@ -1,6 +1,12 @@
-Each program is one `STEP` (with potentially infinite nested `STEP`s) as defined below:
+Each program is one `STEP` (with potentially infinite nested `STEP`s) as defined below.
+
+There may also be a _name_. If omitted, the name of the file will be used.
+
+If version is omitted, the latest 1.x version will be assumed.
 
 ```
+name?
+version?
 STEP = TRANSITION | SERIAL | PARALLEL
 ```
 
