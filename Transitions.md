@@ -108,4 +108,30 @@ ctk: 6530 # coolest
 
 ## Pause
 
-Transitions may define a _pause_, telling Huebot to wait N seconds before moving to the next step. (NOTE the pause occurs _after_ the transition has finished).
+Transitions may have a _pause_, which tells Huebot to wait N seconds before and/or after the transition.
+
+```yaml
+transition:
+  pause:
+    before: 2
+    after: 5.2
+  state:
+    ...
+```
+
+Random times may also be used:
+
+```yaml
+transition:
+  pause:
+    before:
+      random:
+        min: 1.5
+        max: 5.5
+    after:
+      random:
+        min: 5
+        max: 60
+  state:
+    ...
+```
