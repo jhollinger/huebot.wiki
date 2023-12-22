@@ -107,6 +107,17 @@ ctk: 2000 # warmest
 ctk: 6530 # coolest
 ```
 
+## Wait
+
+By default, Huebot waits until a transition is complete before continuing. You can override this with `wait`:
+
+```yaml
+transition:
+  wait: false
+  state:
+    ...
+```
+
 ## Pause
 
 Transitions may have a _pause_, which tells Huebot to wait N seconds before and/or after the transition.
