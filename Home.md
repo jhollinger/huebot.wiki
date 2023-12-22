@@ -74,12 +74,14 @@ serial:
                     state:
                       bri: 254
                       time: 10 # transition over 10 seconds
-                    pause: 5   # pause an extra 5 sec after the transition
+                    pause:
+                      after: 5 # pause an extra 5 sec after the transition
                 - transition:
                     state:
                       bri: 25
                       time: 10
-                    pause: 5
+                    pause:
+                      after: 5
 
           # Parallel branch 2: Fade other lights down and up
           - serial:
@@ -92,12 +94,14 @@ serial:
                     state:
                       bri: 25
                       time: 10
-                    pause: 5
+                    pause:
+                      after: 5
                 - transition:
                     state:
                       bri: 254
                       time: 10
-                    pause: 5
+                    pause:
+                      after: 5
 
     # Finally, dim all the lights
     - transition:
