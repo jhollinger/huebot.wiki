@@ -29,7 +29,8 @@ serial:
         loop:
           timer:
             hours: 1
-        pause: 90
+        pause:
+          after: 90
         steps:
           # Parallel step 1 (runs three serial steps)
           - serial:
