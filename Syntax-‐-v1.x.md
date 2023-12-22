@@ -20,6 +20,7 @@ Devices may be omitted if they're defined in a parent SERIAL or PARALLEL step.
 transition:
   DEVICES?
   PAUSE?
+  WAIT?
   STATE
 ```
 
@@ -104,10 +105,21 @@ inputs: $all | inputs:
 
 ## PAUSE
 
-Pauses the program for N seconds *after* the current step is finished.
+Pauses the program for N seconds before and/or after the current step is finished.
+
+### Version 1.0
 
 ```
-pause: 5 # seconds
+pause: 5 # seconds after
+```
+
+### Version 1.1
+
+```
+pause: 3
+pause:
+  before: 1.5
+  after: 3
 ```
 
 ## LOOP
