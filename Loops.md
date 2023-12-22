@@ -42,6 +42,20 @@ serial:
     ...
 ```
 
+## Random loops
+
+Runs a random number of times within a given range.
+
+```yaml
+serial:
+  loop:
+    random:
+      min: 3
+      max: 13
+  steps:
+    ...
+```
+
 ## Timer loops
 
 Timer loops will run for a specified number of minutes and/or hours. You may specify _hours_, _minutes_, or both.
