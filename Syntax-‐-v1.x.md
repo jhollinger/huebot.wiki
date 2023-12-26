@@ -193,6 +193,7 @@ loop:
   random:
     min: 1
     max: 10
+  PAUSE?
 ```
 
 ### TIMER_LOOP
